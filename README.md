@@ -4,6 +4,8 @@ A **Windows-first guided terminal workbench** that lets beginners execute real P
 
 Designed so you can **develop and test the full UX from Android or any browser** first, then compile and verify real Windows `.exe` / `.msi` installers automatically in **GitHub Actions (`windows-latest`)**—no local Windows PC required.
 
+**Live Android / Browser Sandbox:** https://alexrframe44.github.io/shellcraft/
+
 ## Architecture
 
 - **`src/adapters/ShellAdapter.ts`** — Decoupled execution interface:
